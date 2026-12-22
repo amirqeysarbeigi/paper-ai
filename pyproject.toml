@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools==83.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-ai"
+version = "0.2.0"
+description = "Local PDF indexing and evidence retrieval with page citations"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = "MIT"
+dependencies = ["docling==2.118.1","sentence-transformers==5.7.0","numpy==2.4.6","torch==2.13.0","transformers==5.8.1"]
+
+[project.scripts]
+paper-ai = "paper_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
